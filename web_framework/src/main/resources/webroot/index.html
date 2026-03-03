@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Framework - ec.arem</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to the Web Framework</h1>
+            <p class="subtitle">A lightweight Java web framework by ec.arem</p>
+        </header>
+
+        <main>
+            <section class="info-section">
+                <h2>About This Framework</h2>
+                <p>
+                    This is a lightweight Java web framework that supports REST services
+                    via lambda functions, query parameter extraction, and static file serving.
+                    It provides a simple and expressive API for building web applications.
+                </p>
+            </section>
+
+            <section class="endpoints-section">
+                <h2>Available REST Endpoints</h2>
+                <div class="endpoint-card">
+                    <h3>GET /App/hello</h3>
+                    <p>Returns a greeting with the provided name parameter.</p>
+                    <a href="/App/hello?name=Pedro" class="btn">Try: /App/hello?name=Pedro</a>
+                </div>
+                <div class="endpoint-card">
+                    <h3>GET /App/pi</h3>
+                    <p>Returns the value of Pi (Math.PI).</p>
+                    <a href="/App/pi" class="btn">Try: /App/pi</a>
+                </div>
+            </section>
+
+            <section class="test-section">
+                <h2>Test the API</h2>
+                <div class="test-form">
+                    <label for="nameInput">Enter your name:</label>
+                    <input type="text" id="nameInput" placeholder="e.g., Pedro">
+                    <button onclick="testHelloEndpoint()">Send Request</button>
+                </div>
+                <div id="result" class="result-box"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 ec.arem Web Framework. Built with Java.</p>
+        </footer>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
